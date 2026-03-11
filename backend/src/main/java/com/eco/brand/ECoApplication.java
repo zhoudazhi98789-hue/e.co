@@ -1,0 +1,13 @@
+package com.eco.brand;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ECoApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ECoApplication.class, args);
+	}
+
+}
